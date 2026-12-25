@@ -164,14 +164,6 @@ All protected endpoints expect `Authorization: Bearer <token>`. Errors return `{
 | `PATCH` | `/api/complaints/{id}/department` | `ROLE_ADMIN` | `{ departmentId, note? }` — reassigns and appends to history |
 | `GET` | `/api/uploads/{filename}` | Public (UUID filename) | Serves image inline with `nosniff` header |
 
-## Screenshots
-
-_Add screenshots here after running locally:_
-- `docs/screenshots/login.png` — Login / Create account screen
-- `docs/screenshots/new-report.png` — Citizen report form with map pin and photo previews
-- `docs/screenshots/my-reports.png` — Citizen dashboard and status progress tracks
-- `docs/screenshots/admin-dashboard.png` — Admin queue, filters, and category summary
-- `docs/screenshots/report-detail.png` — Report detail with evidence gallery, map, and history timeline
 
 ## Notes & current limitations
 - Password reset (`forgot-password` / `reset-password`) is not wired yet since no mail provider is configured.
